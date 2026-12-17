@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T19:23:01.098065+00:00",
+  "updated_at": "2026-12-17T01:44:42.177991+00:00",
   "data_referencia": "2026-12-16",
   "airport_icao": "SBBE",
   "airport_name": "Belem",
   "airport_info": {
-    "sg_aerodromo_icao": "SBRJ",
-    "sg_aerodromo_iata": "SDU",
-    "descricao": "SANTOS DUMONT - RIO DE JANEIRO - RJ - BRASIL"
+    "sg_aerodromo_icao": "SBBE",
+    "sg_aerodromo_iata": "BEL",
+    "descricao": "INTERNACIONAL DE BELÉM/VAL DE CANS/JÚLIO CEZAR RIBEIRO - BELÉM - PA - BRASIL"
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
